@@ -11,7 +11,7 @@ requires-python = ">=3.12"
 license = { text = "MIT" }
 authors = [{ name = "YutakaX17" }]
 dependencies = [
-  "Django>=5.2,<5.3",
+  "Django>=5.2,<6.1",
   "djangorestframework>=3.16,<3.17",
   "advanced-hello-world-be-core @ git+https://github.com/YutakaX17/advanced-hello-world-be-core.git@cd9bb57dedee8a5291ec42da45a6dffa5e5a3d97",
 ]
